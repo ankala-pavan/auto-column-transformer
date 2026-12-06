@@ -52,7 +52,7 @@ auto-column-transformer/
 ├── requirements.txt
 ├── demo.py
 ├── notebooks/
-│   └── walkthrough.ipynb
+│   └── notebook.ipynb
 |── pipeline/
     ├── __init__.py
     ├── column_typer.py

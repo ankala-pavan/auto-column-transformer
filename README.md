@@ -53,9 +53,7 @@ auto-column-transformer/
 ├── demo.py
 ├── notebooks/
 │   └── walkthrough.ipynb
-├── pipeline/
-│   ├── __init__.py
-│   ├── column_typer.py
-│   └── build_pipeline.py
-└── tests/
-    └── test_pipeline.py
+|── pipeline/
+    ├── __init__.py
+    ├── column_typer.py
+    └── build_pipeline.py

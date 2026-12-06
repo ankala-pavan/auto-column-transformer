@@ -1,0 +1,1 @@
+Core data handling:pandas>=2.0numpy>=1.24Pipeline / preprocessing:scikit-learn>=1.3
